@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Knowledge Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Dynamic Knowledge Hub</h1>
+            <p>Test Your Skills & Learn Something New</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card" id="quiz-card">
+            <h2>Web Dev Quiz</h2>
+            <div id="quiz-app">
+                <div id="quiz-start-screen">
+                    <p>Test your knowledge with 5 questions.</p>
+                    <button id="start-btn" class="btn">Start Quiz</button>
+                </div>
+
+                <div id="quiz-question-screen" class="hide">
+                    <div id="progress-container">
+                        <div id="progress-bar"></div>
+                        <span id="progress-text">Question 1/5</span>
+                    </div>
+                    <h3 id="question-text">Question goes here</h3>
+                    <div id="answer-buttons" class="btn-grid">
+                        </div>
+                    <button id="next-btn" class="btn btn-next hide">Next</button>
+                </div>
+
+                <div id="quiz-end-screen" class="hide">
+                    <h3>Quiz Complete!</h3>
+                    <p>Your Final Score: <span id="final-score">0</span> out of 5</p>
+                    <button id="restart-btn" class="btn">Try Again</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="card" id="api-card">
+            <h2>Daily Tech Fact</h2>
+            <div id="fact-container">
+                <p id="fact-text">Click the button to fetch a random tech fact!</p>
+                <div id="loader" class="hide"></div>
+            </div>
+            <button id="fetch-fact-btn" class="btn btn-secondary">Get New Fact</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Dynamic Knowledge Hub. Built by Gemini.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
